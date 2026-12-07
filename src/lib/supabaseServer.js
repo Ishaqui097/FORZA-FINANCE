@@ -3,7 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 let cachedAdminClient = null;
 
 export function isSupabaseConfigured() {
-  return Boolean(process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY);
+  return Boolean(process.env.SUPABASE_URL?.trim() && process.env.SUPABASE_SERVICE_ROLE_KEY?.trim());
 }
 
 /**
@@ -16,8 +16,8 @@ export function getSupabaseAdmin() {
   }
   if (!cachedAdminClient) {
     cachedAdminClient = createClient(
-      process.env.SUPABASE_URL,
-      process.env.SUPABASE_SERVICE_ROLE_KEY,
+      process.env.SUPABASE_URL.trim(),
+      process.env.SUPABASE_SERVICE_ROLE_KEY.trim(),
       {
         auth: {
           autoRefreshToken: false,

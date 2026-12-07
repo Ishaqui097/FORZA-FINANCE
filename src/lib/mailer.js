@@ -1,7 +1,7 @@
 import nodemailer from 'nodemailer';
 
 export async function sendEnquiryEmailNotification(enquiry) {
-  const notifyTo = process.env.ENQUIRY_NOTIFY_TO;
+  const notifyTo = process.env.ENQUIRY_NOTIFY_TO?.trim();
   if (!notifyTo) {
     return { sent: false, reason: 'ENQUIRY_NOTIFY_TO not configured' };
   }
