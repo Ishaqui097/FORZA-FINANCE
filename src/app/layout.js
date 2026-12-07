@@ -15,10 +15,18 @@ const jakarta = Plus_Jakarta_Sans({
   display: 'swap',
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+const rawSiteUrl = (process.env.NEXT_PUBLIC_SITE_URL || '').trim();
+let safeMetadataBase = new URL('http://localhost:3000');
+try {
+  if (rawSiteUrl) {
+    safeMetadataBase = new URL(rawSiteUrl);
+  }
+} catch {
+  safeMetadataBase = new URL('http://localhost:3000');
+}
 
 export const metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: safeMetadataBase,
   title: {
     default: 'FORZA Finance & Advisory | Financial Clarity. Business Confidence.',
     template: '%s | FORZA Finance & Advisory',
