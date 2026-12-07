@@ -1,0 +1,48 @@
+import { Cormorant_Garamond, Plus_Jakarta_Sans } from 'next/font/google';
+import './globals.css';
+
+const cormorant = Cormorant_Garamond({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-cormorant',
+  display: 'swap',
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-jakarta',
+  display: 'swap',
+});
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+
+export const metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: 'FORZA Finance & Advisory | Financial Clarity. Business Confidence.',
+    template: '%s | FORZA Finance & Advisory',
+  },
+  description:
+    'We help businesses simplify financial management, navigate taxation, maintain regulatory compliance, and make informed financial decisions through professional advisory and accounting solutions.',
+  openGraph: {
+    type: 'website',
+    locale: 'en_IN',
+    siteName: 'FORZA Finance & Advisory',
+    title: 'FORZA Finance & Advisory | Financial Clarity. Business Confidence.',
+    description:
+      'Independent financial consulting, accounting, taxation, and regulatory compliance advisory.',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en" className={`${cormorant.variable} ${jakarta.variable}`}>
+      <body className="antialiased bg-ivory-50 text-charcoal-900">{children}</body>
+    </html>
+  );
+}
