@@ -28,7 +28,7 @@ try {
 export const metadata = {
   metadataBase: safeMetadataBase,
   title: {
-    default: 'FORZA Financial Services | Financial Clarity. Business Confidence.',
+    default: 'FORZA Financial Services | Accounting, Taxation & Corporate Services',
     template: '%s | FORZA Financial Services',
   },
   description:
@@ -37,9 +37,21 @@ export const metadata = {
     type: 'website',
     locale: 'en_IN',
     siteName: 'FORZA Financial Services',
-    title: 'FORZA Financial Services | Financial Clarity. Business Confidence.',
+    title: 'FORZA Financial Services | Accounting, Taxation & Corporate Services',
     description:
       'Independent financial consulting, accounting, taxation, and regulatory compliance advisory.',
+  },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/icon.png', type: 'image/png', sizes: '32x32' },
+      { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
+      { url: '/icon-512.png', type: 'image/png', sizes: '512x512' },
+    ],
+    shortcut: '/favicon.ico',
+    apple: [
+      { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
+    ],
   },
   robots: {
     index: true,
