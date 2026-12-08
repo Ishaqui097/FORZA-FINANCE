@@ -3,9 +3,9 @@ export const DEFAULT_SITE_SETTINGS = {
   brand_tagline: 'Financial Clarity. Business Confidence.',
   primary_jurisdiction: 'India',
   supported_jurisdictions: 'India (Primary), United States, United Kingdom, United Arab Emirates',
-  contact_email: 'advisory@forza-finance.example',
-  contact_phone: '+91 9542532555 / +91 9014810154',
-  whatsapp_number: '919542532555',
+  contact_email: 'syedishaqui097@gmail.com / ajmalmunawari15@gmail.com',
+  contact_phone: '+91 6281057634 / +91 9014810154',
+  whatsapp_number: '916281057634',
   office_address: 'Registered Office Address — Configurable via Admin Settings',
   regulatory_disclaimer:
     'FORZA Financial Services provides financial consulting, accounting support, and business advisory services. Specific statutory audits, attestations, or regulated filings are performed only where duly authorized under applicable local law or through appropriately licensed professionals.',

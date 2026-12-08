@@ -89,12 +89,21 @@ export default function Footer({ settings = {} }) {
             <ul className="space-y-3 text-sm text-ivory-200/80">
               <li className="flex items-start gap-2.5">
                 <Mail className="h-4 w-4 text-gold-400 shrink-0 mt-1" />
-                <a
-                  href={`mailto:${s.contact_email}`}
-                  className="hover:text-gold-400 break-all"
-                >
-                  {s.contact_email}
-                </a>
+                <div className="space-y-1">
+                  {String(s.contact_email || '')
+                    .split(/[\/,]/)
+                    .map((em) => em.trim())
+                    .filter(Boolean)
+                    .map((em) => (
+                      <a
+                        key={em}
+                        href={`mailto:${em}`}
+                        className="block hover:text-gold-400 break-all"
+                      >
+                        {em}
+                      </a>
+                    ))}
+                </div>
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="h-4 w-4 text-gold-400 shrink-0 mt-1" />

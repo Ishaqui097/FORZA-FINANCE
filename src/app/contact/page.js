@@ -64,12 +64,21 @@ export default async function ContactPage({ searchParams }) {
                   <Mail className="h-5 w-5 text-gold-600 shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold text-forest-950">Business Email</p>
-                    <a
-                      href={`mailto:${settings.contact_email}`}
-                      className="text-charcoal-600 hover:text-forest-900 break-all"
-                    >
-                      {settings.contact_email}
-                    </a>
+                    <div className="space-y-1 text-charcoal-600">
+                      {String(settings.contact_email || '')
+                        .split(/[\/,]/)
+                        .map((em) => em.trim())
+                        .filter(Boolean)
+                        .map((em) => (
+                          <a
+                            key={em}
+                            href={`mailto:${em}`}
+                            className="block hover:text-forest-900 break-all"
+                          >
+                            {em}
+                          </a>
+                        ))}
+                    </div>
                   </div>
                 </div>
 
