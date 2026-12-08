@@ -23,7 +23,7 @@ const ICON_MAP = {
 export const metadata = {
   title: 'Services',
   description:
-    'Explore FORZA Finance & Advisory services across Taxation, Accounting & Bookkeeping, Business Registration, GST & Regulatory Compliance, Audit & Assurance, and Corporate Compliance.',
+    'Explore FORZA Financial Services across Corporate Formation & Structuring, Accounting & Bookkeeping, GST & Regulatory Compliance, Audit & Assurance, and Taxation & Filing Support.',
 };
 
 export default function ServicesOverviewPage() {

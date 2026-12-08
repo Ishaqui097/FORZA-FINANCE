@@ -6,7 +6,7 @@ import SectionHeading from '@/components/ui/SectionHeading';
 export const metadata = {
   title: 'Our Approach',
   description:
-    'Discover how FORZA Finance & Advisory delivers structured financial consulting, accounting discipline, and regulatory compliance.',
+    'Discover how FORZA Financial Services delivers structured financial consulting, accounting discipline, and regulatory compliance.',
 };
 
 const STAGES = [

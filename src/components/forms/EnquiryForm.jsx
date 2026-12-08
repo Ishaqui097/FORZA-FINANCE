@@ -125,7 +125,7 @@ export default function EnquiryForm({
               Enquiry Received
             </p>
             <h3 className="mt-1 font-serif text-2xl font-semibold text-forest-950">
-              Thank you for contacting FORZA Finance &amp; Advisory
+              Thank you for contacting FORZA Financial Services
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-charcoal-600">
               Your enquiry has been logged in our system.
@@ -369,7 +369,7 @@ export default function EnquiryForm({
             className="mt-1 h-4 w-4 rounded-sm border-charcoal-300 text-forest-900 focus:ring-forest-800"
           />
           <span className="text-xs leading-relaxed text-charcoal-600">
-            I consent to FORZA Finance &amp; Advisory processing this enquiry and contacting me
+            I consent to FORZA Financial Services processing this enquiry and contacting me
             regarding the requested services. *
           </span>
         </label>

@@ -6,7 +6,7 @@ import { getPublishedInsights } from '@/lib/publicData';
 export const metadata = {
   title: 'Insights & Financial Resources',
   description:
-    'Articles, regulatory briefings, and financial guidance from FORZA Finance & Advisory.',
+    'Articles, regulatory briefings, and financial guidance from FORZA Financial Services.',
 };
 
 export default async function InsightsPage() {

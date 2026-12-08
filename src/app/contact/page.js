@@ -7,7 +7,7 @@ import { getPublicSettings } from '@/lib/publicData';
 export const metadata = {
   title: 'Contact Us',
   description:
-    'Book a consultation, request a proposal, or contact FORZA Finance & Advisory regarding taxation, accounting, incorporation, and compliance.',
+    'Book a consultation, request a proposal, or contact FORZA Financial Services regarding taxation, accounting, incorporation, and compliance.',
 };
 
 export default async function ContactPage({ searchParams }) {
@@ -36,7 +36,7 @@ export default async function ContactPage({ searchParams }) {
             Client Acquisition &amp; Advisory Desk
           </p>
           <h1 className="font-serif text-4xl sm:text-5xl font-semibold max-w-3xl">
-            Speak With FORZA Finance &amp; Advisory
+            Speak With FORZA Financial Services
           </h1>
           <p className="mt-5 text-base sm:text-lg text-ivory-200/85 max-w-2xl leading-relaxed">
             Whether you are incorporating a new venture, structuring tax compliance, or seeking
@@ -93,7 +93,7 @@ export default async function ContactPage({ searchParams }) {
               {whatsappClean && (
                 <a
                   href={`https://wa.me/${whatsappClean}?text=${encodeURIComponent(
-                    'Hello FORZA Finance & Advisory, I would like to schedule a consultation.'
+                    'Hello FORZA Financial Services, I would like to schedule a consultation.'
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"

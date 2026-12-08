@@ -19,7 +19,7 @@ export default function Footer({ settings = {} }) {
               <div>
                 <p className="font-serif text-xl font-semibold text-ivory-50">FORZA</p>
                 <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-gold-400">
-                  Finance &amp; Advisory
+                  Financial Services
                 </p>
               </div>
             </div>
@@ -108,7 +108,7 @@ export default function Footer({ settings = {} }) {
                 <li className="pt-1">
                   <a
                     href={`https://wa.me/${whatsappClean}?text=${encodeURIComponent(
-                      'Hello FORZA Finance & Advisory, I would like to enquire about your services.'
+                      'Hello FORZA Financial Services, I would like to enquire about your services.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"

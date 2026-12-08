@@ -28,16 +28,16 @@ try {
 export const metadata = {
   metadataBase: safeMetadataBase,
   title: {
-    default: 'FORZA Finance & Advisory | Financial Clarity. Business Confidence.',
-    template: '%s | FORZA Finance & Advisory',
+    default: 'FORZA Financial Services | Financial Clarity. Business Confidence.',
+    template: '%s | FORZA Financial Services',
   },
   description:
     'We help businesses simplify financial management, navigate taxation, maintain regulatory compliance, and make informed financial decisions through professional advisory and accounting solutions.',
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    siteName: 'FORZA Finance & Advisory',
-    title: 'FORZA Finance & Advisory | Financial Clarity. Business Confidence.',
+    siteName: 'FORZA Financial Services',
+    title: 'FORZA Financial Services | Financial Clarity. Business Confidence.',
     description:
       'Independent financial consulting, accounting, taxation, and regulatory compliance advisory.',
   },

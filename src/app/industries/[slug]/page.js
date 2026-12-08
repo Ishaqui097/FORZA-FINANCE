@@ -24,7 +24,7 @@ export async function generateMetadata({ params }) {
       canonical: `${siteUrl}/industries/${industry.slug}`,
     },
     openGraph: {
-      title: `${industry.name} | FORZA Finance & Advisory`,
+      title: `${industry.name} | FORZA Financial Services`,
       description: industry.summary,
       url: `${siteUrl}/industries/${industry.slug}`,
     },
@@ -50,7 +50,7 @@ export default async function IndustryDetailPage({ params }) {
     description: industry.summary,
     provider: {
       '@type': 'ProfessionalService',
-      name: 'FORZA Finance & Advisory',
+      name: 'FORZA Financial Services',
       url: siteUrl,
     },
     areaServed: 'India',

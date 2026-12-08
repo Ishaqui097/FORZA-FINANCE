@@ -1,6 +1,6 @@
-# FORZA Finance & Advisory
+# FORZA Financial Services
 
-Enterprise website, client enquiry platform, and Admin CMS for **FORZA Finance & Advisory** — built with **Next.js (App Router, JavaScript)**, **Tailwind CSS**, **Next.js Serverless Route Handlers**, and **Supabase** for cloud PostgreSQL + Row Level Security (RLS), deployable directly to **Vercel**.
+Enterprise website, client enquiry platform, and Admin CMS for **FORZA Financial Services** — built with **Next.js (App Router, JavaScript)**, **Tailwind CSS**, **Next.js Serverless Route Handlers**, and **Supabase** for cloud PostgreSQL + Row Level Security (RLS), deployable directly to **Vercel**.
 
 ## Architecture
 

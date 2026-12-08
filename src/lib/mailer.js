@@ -8,7 +8,7 @@ export async function sendEnquiryEmailNotification(enquiry) {
 
   const subject = `New FORZA Enquiry [${enquiry.reference_code}] — ${enquiry.service_required}`;
   const text = [
-    'A new client enquiry has been submitted on FORZA Finance & Advisory.',
+    'A new client enquiry has been submitted on FORZA Financial Services.',
     '',
     `Reference: ${enquiry.reference_code}`,
     `Type: ${enquiry.enquiry_type}`,
@@ -33,7 +33,7 @@ export async function sendEnquiryEmailNotification(enquiry) {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        from: process.env.MAIL_FROM || 'FORZA Advisory <onboarding@resend.dev>',
+        from: process.env.MAIL_FROM || 'FORZA Financial Services <onboarding@resend.dev>',
         to: [notifyTo],
         subject,
         text,

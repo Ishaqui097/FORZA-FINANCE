@@ -127,7 +127,7 @@ export default async function ServiceDetailPage({ params }) {
                 Advisory Support
               </p>
               <h2 className="font-serif text-3xl font-semibold text-forest-950 mb-4">
-                How FORZA Finance &amp; Advisory Helps
+                How FORZA Financial Services Helps
               </h2>
               <p className="text-base leading-relaxed text-charcoal-600">
                 {content.howWeHelp}

@@ -8,7 +8,7 @@ import { getPublicSettings } from '@/lib/publicData';
 export const metadata = {
   title: 'About Us',
   description:
-    'Learn about FORZA Finance & Advisory — our mission, vision, values, and structured approach to financial consulting, accounting, and regulatory compliance.',
+    'Learn about FORZA Financial Services — our mission, vision, values, and structured approach to financial consulting, accounting, and regulatory compliance.',
 };
 
 export default async function AboutPage() {
@@ -37,7 +37,7 @@ export default async function AboutPage() {
       <section className="bg-forest-950 text-ivory-50 py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold-400 mb-4">
-            About FORZA Finance &amp; Advisory
+            About FORZA Financial Services
           </p>
           <h1 className="font-serif text-4xl sm:text-5xl font-semibold max-w-3xl leading-tight">
             Independent Financial Advisory Built on Clarity &amp; Discipline

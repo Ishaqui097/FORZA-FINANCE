@@ -1,4 +1,4 @@
--- FORZA Finance & Advisory — Supabase Cloud Schema & Row Level Security (RLS)
+-- FORZA Financial Services — Supabase Cloud Schema & Row Level Security (RLS)
 -- Run this script once in your Supabase SQL Editor.
 
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
@@ -283,7 +283,7 @@ INSERT INTO blog_categories (slug, name, description) VALUES
 ON CONFLICT (slug) DO NOTHING;
 
 INSERT INTO website_settings (setting_key, setting_value, setting_group, is_public) VALUES
-('brand_name', 'FORZA Finance & Advisory', 'BRAND', TRUE),
+('brand_name', 'FORZA Financial Services', 'BRAND', TRUE),
 ('brand_tagline', 'Financial Clarity. Business Confidence.', 'BRAND', TRUE),
 ('primary_jurisdiction', 'India', 'JURISDICTION', TRUE),
 ('supported_jurisdictions', 'India (Primary), United States, United Kingdom, United Arab Emirates', 'JURISDICTION', TRUE),
@@ -291,8 +291,8 @@ INSERT INTO website_settings (setting_key, setting_value, setting_group, is_publ
 ('contact_phone', '+91 00000 00000', 'CONTACT', TRUE),
 ('whatsapp_number', '910000000000', 'CONTACT', TRUE),
 ('office_address', 'Registered Office Address — Configurable via Admin Settings', 'CONTACT', TRUE),
-('regulatory_disclaimer', 'FORZA Finance & Advisory provides financial consulting, accounting support, and business advisory services. Specific statutory audits, attestations, or regulated filings are performed only where duly authorized under applicable local law or through appropriately licensed professionals.', 'LEGAL', TRUE),
-('about_overview', 'FORZA Finance & Advisory is an independent financial consulting and business advisory practice within the FORZA Business Group. We partner with founders, finance leaders, and growing enterprises to bring structure to accounting, clarity to taxation, and discipline to regulatory compliance.', 'ABOUT', TRUE),
+('regulatory_disclaimer', 'FORZA Financial Services provides financial consulting, accounting support, and business advisory services. Specific statutory audits, attestations, or regulated filings are performed only where duly authorized under applicable local law or through appropriately licensed professionals.', 'LEGAL', TRUE),
+('about_overview', 'FORZA Financial Services is an independent financial consulting and business advisory practice within the FORZA Business Group. We partner with founders, finance leaders, and growing enterprises to bring structure to accounting, clarity to taxation, and discipline to regulatory compliance.', 'ABOUT', TRUE),
 ('about_mission', 'To deliver structured, transparent, and dependable financial advisory that enables businesses to operate with clarity and confidence.', 'ABOUT', TRUE),
 ('about_vision', 'To be a trusted financial and regulatory advisory partner for growth-oriented enterprises across India and international markets.', 'ABOUT', TRUE),
 ('leadership_section_enabled', 'false', 'ABOUT', TRUE)

@@ -88,7 +88,7 @@ export default async function HomePage() {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-24 sm:py-32">
           <div className="max-w-3xl">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-gold-400 mb-5">
-              FORZA Finance &amp; Advisory
+              FORZA Financial Services
             </p>
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.1] text-ivory-50">
               Financial Clarity. Business Confidence.
@@ -117,7 +117,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 2. Introduction to FORZA Finance & Advisory */}
+      {/* 2. Introduction to FORZA Financial Services */}
       <section className="py-20 sm:py-24 bg-ivory-50">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -129,7 +129,7 @@ export default async function HomePage() {
             </div>
             <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-charcoal-600">
               <p>
-                FORZA Finance &amp; Advisory is an independent financial consulting and advisory
+                FORZA Financial Services is an independent financial consulting and advisory
                 practice within the FORZA Business Group. We work alongside founders, directors,
                 and finance teams to establish dependable accounting systems, disciplined tax
                 compliance, and sound corporate governance.
@@ -144,7 +144,7 @@ export default async function HomePage() {
                   href="/about"
                   className="inline-flex items-center gap-2 text-sm font-semibold text-forest-900 hover:text-gold-600 transition-colors"
                 >
-                  Learn more about FORZA Finance &amp; Advisory
+                  Learn more about FORZA Financial Services
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
@@ -385,7 +385,7 @@ export default async function HomePage() {
             Ready to Bring Clarity to Your Financial Operations?
           </h2>
           <p className="mt-4 text-base sm:text-lg text-ivory-200/80 max-w-2xl mx-auto">
-            Connect with FORZA Finance &amp; Advisory to discuss your accounting, taxation,
+            Connect with FORZA Financial Services to discuss your accounting, taxation,
             incorporation, or regulatory compliance requirements.
           </p>
           <div className="mt-9 flex flex-col sm:flex-row justify-center gap-4">

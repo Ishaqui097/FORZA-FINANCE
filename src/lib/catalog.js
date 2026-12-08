@@ -1,5 +1,5 @@
 export const DEFAULT_SITE_SETTINGS = {
-  brand_name: 'FORZA Finance & Advisory',
+  brand_name: 'FORZA Financial Services',
   brand_tagline: 'Financial Clarity. Business Confidence.',
   primary_jurisdiction: 'India',
   supported_jurisdictions: 'India (Primary), United States, United Kingdom, United Arab Emirates',
@@ -8,9 +8,9 @@ export const DEFAULT_SITE_SETTINGS = {
   whatsapp_number: '910000000000',
   office_address: 'Registered Office Address — Configurable via Admin Settings',
   regulatory_disclaimer:
-    'FORZA Finance & Advisory provides financial consulting, accounting support, and business advisory services. Specific statutory audits, attestations, or regulated filings are performed only where duly authorized under applicable local law or through appropriately licensed professionals.',
+    'FORZA Financial Services provides financial consulting, accounting support, and business advisory services. Specific statutory audits, attestations, or regulated filings are performed only where duly authorized under applicable local law or through appropriately licensed professionals.',
   about_overview:
-    'FORZA Finance & Advisory is an independent financial consulting and business advisory practice within the FORZA Business Group. We partner with founders, finance leaders, and growing enterprises to bring structure to accounting, clarity to taxation, and discipline to regulatory compliance.',
+    'FORZA Financial Services is an independent financial consulting and business advisory practice within the FORZA Business Group. We partner with founders, finance leaders, and growing enterprises to bring structure to accounting, clarity to taxation, and discipline to regulatory compliance.',
   about_mission:
     'To deliver structured, transparent, and dependable financial advisory that enables businesses to operate with clarity and confidence.',
   about_vision:
@@ -496,7 +496,7 @@ export function buildDefaultServicePageContent(category, service) {
   }
   return {
     heroHeadline: service.name,
-    overview: `${service.shortDescription} Within our ${category.name} practice, FORZA Finance & Advisory delivers structured, transparent support tailored to your business scale and operating jurisdiction.`,
+    overview: `${service.shortDescription} Within our ${category.name} practice, FORZA Financial Services delivers structured, transparent support tailored to your business scale and operating jurisdiction.`,
     challenges: [
       'Evolving statutory rules and interpretation nuances that create uncertainty for leadership teams.',
       'Fragmented financial documentation and manual reconciliations leading to delayed filings or reporting.',

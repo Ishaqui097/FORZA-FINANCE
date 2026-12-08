@@ -6,7 +6,7 @@ export const INDUSTRIES = [
     summary:
       'Healthcare accounting, financial controls, regulatory documentation, and monthly financial reporting for clinics, diagnostics, and life sciences entities.',
     overview:
-      'Healthcare and life sciences organizations operate under strict documentation standards, multi-channel billing cycles, and high procurement volumes. FORZA Finance & Advisory supports hospitals, diagnostic centers, clinics, and life sciences firms with structured accounting, bank reconciliations, internal controls, and disciplined tax compliance.',
+      'Healthcare and life sciences organizations operate under strict documentation standards, multi-channel billing cycles, and high procurement volumes. FORZA Financial Services supports hospitals, diagnostic centers, clinics, and life sciences firms with structured accounting, bank reconciliations, internal controls, and disciplined tax compliance.',
     challenges: [
       'Reconciling patient billing, insurance settlements, and pharmacy or lab receipts across multiple bank and payment accounts.',
       'Maintaining accurate documentation and GST treatment across exempt healthcare services versus taxable medical supplies.',

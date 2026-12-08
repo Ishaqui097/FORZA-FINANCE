@@ -40,7 +40,7 @@ export default function Header() {
               FORZA
             </span>
             <span className="block text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-600">
-              Finance &amp; Advisory
+              Financial Services
             </span>
           </div>
         </Link>
@@ -160,7 +160,7 @@ export default function Header() {
                               Sector Focus
                             </p>
                             <p className="text-sm text-charcoal-600">
-                              Seven core industries supported by FORZA Finance &amp; Advisory.
+                              Seven core industries supported by FORZA Financial Services.
                             </p>
                           </div>
                           <Link
