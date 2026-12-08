@@ -98,7 +98,21 @@ export default function Footer({ settings = {} }) {
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="h-4 w-4 text-gold-400 shrink-0 mt-1" />
-                <span>{s.contact_phone}</span>
+                <div className="space-y-1">
+                  {String(s.contact_phone || '')
+                    .split(/[\/,]/)
+                    .map((num) => num.trim())
+                    .filter(Boolean)
+                    .map((num) => (
+                      <a
+                        key={num}
+                        href={`tel:${num.replace(/\s+/g, '')}`}
+                        className="block hover:text-gold-400"
+                      >
+                        {num}
+                      </a>
+                    ))}
+                </div>
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="h-4 w-4 text-gold-400 shrink-0 mt-1" />

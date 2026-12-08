@@ -77,7 +77,21 @@ export default async function ContactPage({ searchParams }) {
                   <Phone className="h-5 w-5 text-gold-600 shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold text-forest-950">Telephone</p>
-                    <p className="text-charcoal-600">{settings.contact_phone}</p>
+                    <div className="space-y-1 text-charcoal-600">
+                      {String(settings.contact_phone || '')
+                        .split(/[\/,]/)
+                        .map((num) => num.trim())
+                        .filter(Boolean)
+                        .map((num) => (
+                          <a
+                            key={num}
+                            href={`tel:${num.replace(/\s+/g, '')}`}
+                            className="block hover:text-forest-900"
+                          >
+                            {num}
+                          </a>
+                        ))}
+                    </div>
                   </div>
                 </div>
 
