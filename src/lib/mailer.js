@@ -24,16 +24,19 @@ export async function sendEnquiryEmailNotification(enquiry) {
     enquiry.message,
   ].join('\n');
 
+  const resendKey = process.env.RESEND_API_KEY?.trim();
+  const mailFrom = process.env.MAIL_FROM?.trim();
+
   // Option 1: Resend HTTPS API (recommended for Vercel serverless)
-  if (process.env.RESEND_API_KEY) {
+  if (resendKey) {
     const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: {
-        Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
+        Authorization: `Bearer ${resendKey}`,
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        from: process.env.MAIL_FROM || 'FORZA Financial Services <onboarding@resend.dev>',
+        from: mailFrom || 'FORZA Financial Services <onboarding@resend.dev>',
         to: [notifyTo],
         subject,
         text,
@@ -47,19 +50,24 @@ export async function sendEnquiryEmailNotification(enquiry) {
   }
 
   // Option 2: Nodemailer SMTP
-  if (process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS) {
+  const smtpHost = process.env.SMTP_HOST?.trim();
+  const smtpPort = Number((process.env.SMTP_PORT || '587').trim());
+  const smtpUser = process.env.SMTP_USER?.trim();
+  const smtpPass = process.env.SMTP_PASS?.trim();
+
+  if (smtpHost && smtpUser && smtpPass) {
     const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST,
-      port: Number(process.env.SMTP_PORT || 587),
-      secure: Number(process.env.SMTP_PORT) === 465,
+      host: smtpHost,
+      port: smtpPort,
+      secure: smtpPort === 465,
       auth: {
-        user: process.env.SMTP_USER,
-        pass: process.env.SMTP_PASS,
+        user: smtpUser,
+        pass: smtpPass,
       },
     });
 
     await transporter.sendMail({
-      from: process.env.MAIL_FROM || process.env.SMTP_USER,
+      from: mailFrom || smtpUser,
       to: notifyTo,
       subject,
       text,
