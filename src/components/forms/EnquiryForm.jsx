@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { CheckCircle2, AlertCircle, Loader2, ArrowRight } from 'lucide-react';
+import { CheckCircle2, AlertCircle, Loader2, ArrowRight, Copy, Check } from 'lucide-react';
 import { publicApi } from '@/lib/api';
 import { validateEnquiryForm } from '@/lib/validation';
 import { SERVICE_CATEGORIES } from '@/lib/catalog';
@@ -51,6 +51,18 @@ export default function EnquiryForm({
   const [submitting, setSubmitting] = useState(false);
   const [serverError, setServerError] = useState('');
   const [successData, setSuccessData] = useState(null);
+  const [copiedRef, setCopiedRef] = useState(false);
+
+  const handleCopyRef = async () => {
+    if (!successData?.referenceCode) return;
+    try {
+      await navigator.clipboard.writeText(successData.referenceCode);
+      setCopiedRef(true);
+      setTimeout(() => setCopiedRef(false), 2000);
+    } catch {
+      setCopiedRef(false);
+    }
+  };
 
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
@@ -133,12 +145,29 @@ export default function EnquiryForm({
                 <>
                   {' '}
                   Reference ID:{' '}
-                  <span className="font-semibold text-forest-900">
-                    {successData.referenceCode}
+                  <span className="inline-flex items-center gap-1.5 font-semibold text-forest-900">
+                    <span>{successData.referenceCode}</span>
+                    <button
+                      type="button"
+                      onClick={handleCopyRef}
+                      title="Copy Reference ID"
+                      aria-label="Copy Reference ID"
+                      className="inline-flex items-center gap-1 rounded-sm border border-charcoal-200 bg-ivory-50 px-1.5 py-0.5 text-xs font-medium text-charcoal-700 hover:border-forest-800 hover:text-forest-900 transition"
+                    >
+                      {copiedRef ? (
+                        <>
+                          <Check className="h-3.5 w-3.5 text-forest-800" />
+                          <span>Copied</span>
+                        </>
+                      ) : (
+                        <Copy className="h-3.5 w-3.5" />
+                      )}
+                    </button>
                   </span>
                   .
                 </>
-              )}
+              )}{' '}
+              One of our executive will get in touch with you shortly.
             </p>
             <button
               type="button"
