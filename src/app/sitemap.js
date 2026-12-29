@@ -13,6 +13,8 @@ export default function sitemap() {
     '/approach',
     '/insights',
     '/contact',
+    '/finance/privacy-policy',
+    '/finance/terms-and-conditions',
   ].map((route) => ({
     url: `${siteUrl}${route}`,
     lastModified: now,

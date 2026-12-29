@@ -149,11 +149,25 @@ export default function Footer({ settings = {} }) {
         {/* Regulatory Disclaimer */}
         <div className="mt-12 border-t border-forest-800 pt-8 text-xs leading-relaxed text-ivory-200/65 space-y-3">
           <p>{s.regulatory_disclaimer}</p>
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
             <p>
               &copy; {new Date().getFullYear()} {s.brand_name}. All rights reserved.
             </p>
-            <p className="text-ivory-200/50">Part of FORZA Business Group</p>
+            <div className="flex flex-wrap items-center gap-5 text-ivory-200/75">
+              <Link
+                href="/finance/privacy-policy"
+                className="hover:text-gold-400 transition-colors"
+              >
+                Privacy Policy
+              </Link>
+              <Link
+                href="/finance/terms-and-conditions"
+                className="hover:text-gold-400 transition-colors"
+              >
+                Terms &amp; Conditions
+              </Link>
+              <span className="text-ivory-200/50">Part of FORZA Business Group</span>
+            </div>
           </div>
         </div>
       </div>

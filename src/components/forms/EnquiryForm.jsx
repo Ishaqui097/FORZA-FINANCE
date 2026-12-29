@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { CheckCircle2, AlertCircle, Loader2, ArrowRight, Copy, Check } from 'lucide-react';
 import { publicApi } from '@/lib/api';
 import { validateEnquiryForm } from '@/lib/validation';
@@ -398,8 +399,15 @@ export default function EnquiryForm({
             className="mt-1 h-4 w-4 rounded-sm border-charcoal-300 text-forest-900 focus:ring-forest-800"
           />
           <span className="text-xs leading-relaxed text-charcoal-600">
-            I consent to FORZA Financial Services processing this enquiry and contacting me
-            regarding the requested services. *
+            I have read the{' '}
+            <Link
+              href="/finance/privacy-policy"
+              className="font-semibold text-forest-900 underline underline-offset-4 hover:text-gold-600"
+            >
+              Privacy Policy
+            </Link>{' '}
+            and understand how FORZA Financial Services processes my personal information to
+            respond to my enquiry. *
           </span>
         </label>
         {fieldErrors.consentGiven && (
